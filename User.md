@@ -1,5 +1,5 @@
  - name `String`
- - password `String`
  - profile `String`
- - mail adress `String`
+ - mail address `String`
+ - Number of plays `Number`
  
